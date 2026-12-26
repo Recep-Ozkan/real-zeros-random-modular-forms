@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these computations, please cite this software version."
+type: software
+title: "Real zeros of random modular forms: certified computations at weight 36"
+authors:
+  - family-names: "Özkan"
+    given-names: "Recep"
+    orcid: "https://orcid.org/0000-0002-6088-3496"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/Recep-Ozkan/real-zeros-random-modular-forms"
+abstract: >-
+  Python code for computing the expected number of distinct real zeros of
+  a random modular form of weight 36 for the full modular group. The code
+  encloses the Petersson Gram matrix and the expected count using Arb ball
+  arithmetic. It also computes the two vertical tails and checks the mean
+  using a discriminant formula in floating-point arithmetic.
+keywords:
+  - modular forms
+  - real zeros
+  - random polynomials
+  - Petersson inner product
+  - interval arithmetic

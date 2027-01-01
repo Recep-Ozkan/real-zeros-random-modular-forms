@@ -1,6 +1,11 @@
 # Real zeros of random modular forms
 
-Reproducibility code for Section 6 and Appendix A of *On the Expected Number of Real Zeros of Random Modular Forms* by [Recep Özkan](https://orcid.org/0000-0002-6088-3496).
+[![arXiv](https://img.shields.io/badge/arXiv-2612.43914-b31b1b.svg)](https://arxiv.org/abs/2612.43914)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25667264.svg)](https://doi.org/10.5281/zenodo.25667264)
+
+Reproducibility code for Section 6 and Appendix A of
+*[On the Expected Number of Real Zeros of Random Modular Forms](https://arxiv.org/abs/2612.43914)*
+by [Recep Özkan](https://orcid.org/0000-0002-6088-3496).
 
 At weight 36, the expected number of distinct real zeros lies strictly between **1.89426429173** and **1.89426429175**. The count excludes the cusp. The scripts compute their inputs from Fourier expansions and require no external data.
 
